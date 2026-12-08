@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinematic Car Film"
+  short_description: "Create car films from one creative brief"
+  default_prompt: "Use $cinematic-car-film to create a cinematic car video from my brief and reference assets."

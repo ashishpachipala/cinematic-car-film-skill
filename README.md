@@ -47,4 +47,3 @@ scripts/                   Repository checks
 ```
 
 The skill and repository-authored documentation are open source under MIT. Supplied videos, celebrity likenesses, vehicle sheets, marks and other third-party references have separate, unverified rights and are not licensed by the code license. This independent fan project is not endorsed by Brad Pitt, F1, Apple, Higgsfield or any racing team.
-
